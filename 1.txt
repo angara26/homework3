@@ -1,1 +1,2 @@
 Some text
+changed from branch_with_conflicts
